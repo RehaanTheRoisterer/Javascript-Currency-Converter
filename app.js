@@ -53,6 +53,6 @@ btn.addEventListener("click", async (evt) => {
     updateExchangeRate();
 });
 
-document.addEventListener("load", () => {
+window.addEventListener("load", () => {
     updateExchangeRate();
 });
