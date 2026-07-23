@@ -27,7 +27,7 @@ for (let select of dropdownSelect) {
 const updateExchangeRate = async () => {
     let amount = document.querySelector(".amount input");
     let amtVal = amount.value;
-    if (amtVal === "" || amtVal < 1) {
+    if (!/^\d+$/.test(amtVal) || Number(amtVal) < 1) {
         amtVal = 1;
         amount.value = "1";
     }
